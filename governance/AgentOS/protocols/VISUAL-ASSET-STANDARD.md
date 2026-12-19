@@ -361,7 +361,7 @@ bundled skill `skills/visual-asset-production/`：
 - `references/iso-primitives.md` —— 原语库用法
 - `references/scene-brief-grammar.md` —— 实景底图 brief 写法（基于 40 条真实描述的统计）
 - `assets/templates/dfm-spec-sheet.json` —— 规范契约模板
-- `assets/samples/dfm-panel-sample-zh.png` —— 面板样板
+- 面板样板图 —— 本版本不随包携带（二进制资产不进入文本版），由 `scripts/dfm_panel.py` 按契约模板生成
 
 ---
 

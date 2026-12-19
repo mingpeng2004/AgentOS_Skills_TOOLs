@@ -144,3 +144,26 @@ VS Code 集成、委派子智能体），不可按客户端或个人偏好豁免
 依据 `protocols/DESKTOP-NONINTERFERENCE.md`（2026-10-31 用户裁决，按系统级要求处理）。
 本条适用于本机所有智能体、以后新装的智能体，以及全部客户端（MiniMax Code、Kimi Code、
 VS Code 集成、委派子智能体），不可按客户端或个人偏好豁免。
+
+## 11. 不连接 PTC 官方域名
+
+本机安装的 PTC Creo Parametric 12.4.0.0 使用**本地 license 的正式安装**（uncounted 许可，
+`C:\PTC\License\PTC_D_SSQ_CREO12-420250824.dat`）。
+**任何智能体、任何进程、任何任务，一律不得连接 PTC 官方域名**（`ptc.com` 及其全部子域，
+含 `support` / `dl` / `download` / `cgi` / `api` 等）。
+
+[规范] ① **不得**以取 SDK、申请许可、拿 passcode、查官方文档、升级补丁为由访问上述域名；
+② **不得**做任何许可证破解、补丁或绕过许可检查的操作——已安装组件按现状使用，
+"某能力是否可用"作为待实测项，既不假设成立也不假设不可用；
+③ **不得**把"PTC 官网"当作 Creo 能力的事实来源——能力面以**本机安装目录 + 本机离线文档 +
+本机注册表实测 + 本机既有资产**为准；
+④ 依赖官方账号才能做的事，直接判为**不可达并如实上报**，改走本机既有资产
+（如 `000_Hermes_Agent\metal-system` 的 `cad-venv` / `scripts` / `kb`）；
+⑤ **对 `C:\Program Files\PTC` 与 `C:\PTC\License` 零写入**；不得运行 `protk_unlock`；
+   完整性以哈希存证校验（`creo_mcp/integrity.py`），基线落我方目录、不落 PTC 目录；
+⑥ **表述纪律**：不得把本机 Creo 称为"破解版 / 特别版 / 盗版"——用户有本地 license。
+
+依据 `protocols/PTC-OFFLINE-POLICY.md`（2026-12-04 用户裁决，按系统级要求处理）。
+本条适用于本机所有智能体、以后新装的智能体，以及全部客户端（MiniMax Code、Kimi Code、
+VS Code 集成、委派子智能体），不可按客户端或个人偏好豁免。
+第三方来源（GitHub / npm / PyPI 及其国内镜像 / 非 PTC 厂商官网）不受本条限制。

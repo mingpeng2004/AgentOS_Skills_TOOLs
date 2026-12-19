@@ -26,14 +26,14 @@
   "test_the_confidential_file_itself_is_still_present_locally"
  ],
  "agentos_sha256": {
-  "policies/NON-DISTRIBUTABLE.json": "d734baaf926db634d6287ef30cc31290f7b040f3f6eb02450025989476e9b26a",
+  "policies/NON-DISTRIBUTABLE.json": "3d5bd60895d8d6ecce632e685e1c1a64bfa4de843fbb66eaafd55177fd39db6b",
   "policies/REDACTION-TERMS.example.json": "b0102d94be3064ae2cc0ef040cd855d15e9a1d14bce173f53c11355f3acfe341",
   "installer/AgentOS.Setup.cs": "bbda8bdbfdcb6e5a25563b151e63ca7711f8c5e4b80ef0bdcea102ccc5f7e9a2",
   "installer/build-installer.ps1": "f69f6c1fff57b1561046f7c75b5efc14191fe679783a07d332d5ddb7fc9483f9",
   "tests/test_agentos_non_distributable.py": "01c59b321403beea7cabd1eb786bfa0bf975f21e4f895b88a1c1425ac8845785"
  },
  "tested_against_sha256": {
-  "policies/NON-DISTRIBUTABLE.json": "d734baaf926db634d6287ef30cc31290f7b040f3f6eb02450025989476e9b26a",
+  "policies/NON-DISTRIBUTABLE.json": "3d5bd60895d8d6ecce632e685e1c1a64bfa4de843fbb66eaafd55177fd39db6b",
   "policies/REDACTION-TERMS.example.json": "b0102d94be3064ae2cc0ef040cd855d15e9a1d14bce173f53c11355f3acfe341",
   "installer/AgentOS.Setup.cs": "c8fd3ececba904c04fee381e985945bf591e4037f12721cd9c4a5e10a33f7e90",
   "installer/build-installer.ps1": "35f1df33b2a5f8650fa012a2032a4ac4620e9755e43975e12a1d61b7f5615187",

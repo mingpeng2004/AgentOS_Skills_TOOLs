@@ -23,11 +23,11 @@
     },
     "capability-assets.json": {
       "bytes": 46408,
-      "sha256": "5e80f60f5108941a65d1ceabfa05c6f493ba1cfba7856e241da353bcd856e132"
+      "sha256": "ed577e863fbb30f8661c7864f6f307e15a2bd518f7ff63d374bda380905bd728"
     },
     "catalog.json": {
-      "bytes": 755294,
-      "sha256": "0e0f22015652378a871b31b8e01700425a4752c988fec4fa339e5cb37d373e7a"
+      "bytes": 775573,
+      "sha256": "7c7edeb31a624bc68eeba34925d6100063bf067699209cda2e8e79c1600db041"
     },
     "config/policy.example.json": {
       "bytes": 361,
@@ -47,11 +47,11 @@
     },
     "evidence/installer-gate-receipt.json": {
       "bytes": 3441,
-      "sha256": "824361022286c86f73813e810a85de4c69e24e27db14095af87becdde158afd6"
+      "sha256": "e0313697ce5408061f310c6ebdd383c7290eb27e702acdb13b5a85b7c3cf335f"
     },
     "evidence/inventory.json": {
-      "bytes": 7112,
-      "sha256": "29fafa21bc78dc0e2e3eceb0b9ec25fc3e16fe1e34b928867f3ab6bd4fe95397"
+      "bytes": 12828,
+      "sha256": "fd466e120c643ba992cf156ca1884845aaab8c12157c7a1bbe33c1e2e0859a09"
     },
     "evidence/learning.json": {
       "bytes": 1756,
@@ -59,7 +59,7 @@
     },
     "evidence/validation.json": {
       "bytes": 2354,
-      "sha256": "1584d02bda8e5d9029da599ffc0f8501d4a09dd89c35e2045d042f797bd8fd99"
+      "sha256": "f003b756cb422dd16670ca70beb66d7b1ca97539c855b49c4da0c44820fd7654"
     },
     "governance/AgentOS/README.md": {
       "bytes": 8629,
@@ -174,8 +174,8 @@
       "sha256": "127d3a394537ac7158de15a5d66642ca9e4ab2a510a956fc771b1112b4e0a4b5"
     },
     "governance/AgentOS/constitution/AGENTOS-CONSTITUTION.md": {
-      "bytes": 11071,
-      "sha256": "2eca0027cf35d41f84bb44937273b6ac4938e3faead853a68c5566606b06185d"
+      "bytes": 12899,
+      "sha256": "ddaf79a315562ea2f9b383a937469bef1edb99480ac94a11eab1ee3bd639611f"
     },
     "governance/AgentOS/installer/AgentOS.Setup.cs": {
       "bytes": 50808,
@@ -211,7 +211,7 @@
     },
     "governance/AgentOS/policies/NON-DISTRIBUTABLE.json": {
       "bytes": 11010,
-      "sha256": "d734baaf926db634d6287ef30cc31290f7b040f3f6eb02450025989476e9b26a"
+      "sha256": "3d5bd60895d8d6ecce632e685e1c1a64bfa4de843fbb66eaafd55177fd39db6b"
     },
     "governance/AgentOS/policies/REDACTION-TERMS.example.json": {
       "bytes": 1565,
@@ -222,12 +222,12 @@
       "sha256": "2cd48f93a2a5cf63ec19844a79f741b3acc4d71e3eab7c2dbb4a81af7135d8ec"
     },
     "governance/AgentOS/policies/ROLE-ROUTING.json": {
-      "bytes": 12787,
-      "sha256": "fa47cb4406de3efe8003480ca063074efa204ff1387aa83e4c36ff8dbbd6f9bc"
+      "bytes": 18677,
+      "sha256": "9de36fb816883e91cb4f13e429fc0a88b7444f43049ac38a70a671c1ee0699b6"
     },
     "governance/AgentOS/policies/SKILL-REGISTRY.json": {
-      "bytes": 151095,
-      "sha256": "65161c8acd6decf703eced647e8a93dedf6f6d71f681b9413ae10a194a371c42"
+      "bytes": 158522,
+      "sha256": "d68e7a6eb59c0902443eab6d95f12d3e3e5f1611e1d3ccc76deadceebe3f04dc"
     },
     "governance/AgentOS/profiles/EMBEDDED.md": {
       "bytes": 2617,
@@ -254,8 +254,8 @@
       "sha256": "94173094cf19c3f71c26a70d5a92d044c9fca794975d345f999d663a01dce051"
     },
     "governance/AgentOS/protocols/CAPABILITY-OBJECTIVE.md": {
-      "bytes": 10327,
-      "sha256": "d20187da17e6054b8f1e9ea7f62998384bf0cec7eca6860ebf6b2c1d68ca61bf"
+      "bytes": 10743,
+      "sha256": "23ff97b348168e32402b6bea5a15f5ea430cf64e6d05e2dca7624cb1e67eec07"
     },
     "governance/AgentOS/protocols/CLIENT-ADAPTER-CONTRACT.md": {
       "bytes": 3366,
@@ -321,6 +321,10 @@
       "bytes": 1124,
       "sha256": "734bfea444657fa73cf8bca25138ec830657bfbcb662699fbc76a2790e0a76f3"
     },
+    "governance/AgentOS/protocols/PTC-OFFLINE-POLICY.md": {
+      "bytes": 4979,
+      "sha256": "574584e92c607655bc433cb149df1b9cbc92e93ffbe748a8993842af656dc28c"
+    },
     "governance/AgentOS/protocols/QUALITY-GATE.md": {
       "bytes": 4759,
       "sha256": "20e7feb19fe2f374d829b22a0bd0a67fb4c25c4c60b8d3e73b61b93e4c80017d"
@@ -366,8 +370,8 @@
       "sha256": "fcca1a465cda9e19ab8ea44e1418d03e7cf65e344fdfc2997faed29ec9d384d6"
     },
     "governance/AgentOS/protocols/VISUAL-ASSET-STANDARD.md": {
-      "bytes": 66473,
-      "sha256": "31051f1454392d6eea88e6afcb83e064027bb26e1041641c6876d6a515898bc5"
+      "bytes": 66550,
+      "sha256": "32c94eb154d94b6a287870b826d7635dd1c8acfbc66c77c567c673216894522d"
     },
     "governance/AgentOS/protocols/WEEKLY-LEARNING.md": {
       "bytes": 3377,
@@ -382,8 +386,8 @@
       "sha256": "dc951d65b785e29a25d4cdd9d281ec5228d841acbd7e27d679062ff0c29b0e08"
     },
     "governance/AgentOS/runtime/AGENT-IMPORT.md": {
-      "bytes": 7040,
-      "sha256": "0d181fc9822fd9ebe3319db2fbd3c9ae508805785b78241a57540d820dd515b5"
+      "bytes": 7606,
+      "sha256": "36dae9fc6ebd62be36b5c7720574b43c86cb1f71a2708c256ac8b2e693fd5f1f"
     },
     "governance/AgentOS/runtime/BOOT.md": {
       "bytes": 8299,
@@ -394,8 +398,8 @@
       "sha256": "d054db5e2c800e271df74837d5da38616c7c58f61562bfc6bbf33a343fce7efa"
     },
     "governance/AgentOS/runtime/IMPORT-MANIFEST.json": {
-      "bytes": 15363,
-      "sha256": "48054f96c455ae29a889d6bf71e247fb6f6013a33e3785766aeb59f63c9ec984"
+      "bytes": 15548,
+      "sha256": "5517f996d4f5c3f0bf7070f78524ce155e61a0ddac1a98e5b2aa0caf225f6aff"
     },
     "governance/AgentOS/runtime/client-adapters.json": {
       "bytes": 39068,
@@ -658,8 +662,8 @@
       "sha256": "479a6d0943ca704ead75a5e6b406ea23726a71e6f930db9504eb1dce90dbbebb"
     },
     "governance/AgentOS/skills/visual-asset-production/SKILL.md": {
-      "bytes": 10986,
-      "sha256": "9f337fbbff86ff8ab0f2380662a31ebe50bec9026fc429909c7933fbf70aa7ca"
+      "bytes": 11047,
+      "sha256": "8734d82e5b650dca29a2f332d3a031a88c70a83d37594c15bd758d7aacf6a3bb"
     },
     "governance/AgentOS/skills/visual-asset-production/assets/templates/dfm-spec-sheet.json": {
       "bytes": 3786,
@@ -674,8 +678,8 @@
       "sha256": "04106a0de8fc8b8dfc172fd4749b5d21c2b81675bcd49ccec91596d436089559"
     },
     "governance/AgentOS/skills/visual-asset-production/references/dfm-panel-grammar.md": {
-      "bytes": 9889,
-      "sha256": "01e52ff591143f0fa4f6abc806ba12e78cc444b1dea0cf4016449de120facb0b"
+      "bytes": 9900,
+      "sha256": "09d9ffd62cfe0dc7591f23c43abf949e2537eb8c06cd1066c0c562de3bf33140"
     },
     "governance/AgentOS/skills/visual-asset-production/references/iso-primitives.md": {
       "bytes": 5669,

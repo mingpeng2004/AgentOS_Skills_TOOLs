@@ -4162,6 +4162,165 @@
         "Apply ui-product-catalog within the current confirmed scope; label missing facts.",
         "Produce the declared result, verify it, and link current claims before handoff."
       ]
+    },
+    {
+      "acceptance": [
+        "The page passes the upstream detect.mjs audit with no P0 finding, and every design decision traces to a register and a dial."
+      ],
+      "availability": "candidate",
+      "domain": "D",
+      "downstream": [],
+      "failure_modes": [
+        {
+          "failure": "Missing or outdated input",
+          "response": "Block dependent work and acquire the authoritative asset."
+        },
+        {
+          "failure": "Unsupported specialist or standard claim",
+          "response": "Mark unvalidated and request the relevant tool or specialist."
+        },
+        {
+          "failure": "Repeated failed attempt",
+          "response": "Change path at second failure; root-cause table at third; escalate at fourth."
+        }
+      ],
+      "group": "ui",
+      "id": "ui-finesse-craft",
+      "inputs": [
+        "task",
+        "goals",
+        "constraints"
+      ],
+      "limits": "finesse 方法已提供：register 分流（brand/product/commerce/h5）、三旋钮（SOUL/SPECTACLE/DENSITY）、反廉价黑名单、detect.mjs 正则层检查。⚠ 仅为**正则层**：它查不出「气质不对」「假截图」「通用卡片网格」这类需要人眼或Playwright 判定的项，上游自己也写明这一点。⚠ 触发已收窄为点名才用，不替代本机既有的 design-taste-frontend / ui-ux-pro-max 等通用设计 skill。 Portable release: specialist Skill is reference-only/not redistributed; obtain and verify a licensed provider before use.",
+      "outputs": [
+        {
+          "format": "project-owned file",
+          "id": "result",
+          "purpose": "ui-finesse-craft result linked to task and acceptance evidence"
+        }
+      ],
+      "provider": null,
+      "resources": [],
+      "scenarios": [
+        "Build or polish a brand-facing page, product UI, commerce page or mobile H5 with the finesse register-routing method, and audit it against the anti-cheap blacklist."
+      ],
+      "triggers": [
+        "finesse-ui",
+        "finesse method",
+        "anti-cheap checklist"
+      ],
+      "upstream": [],
+      "workflow": [
+        "Read only the task and declared authoritative inputs.",
+        "Apply ui-finesse-craft within the current confirmed scope; label missing facts.",
+        "Produce the declared result, verify it, and link current claims before handoff."
+      ]
+    },
+    {
+      "acceptance": [
+        "Every term offered is traceable to an exact phrase the user used this turn, and each H5 trap is mentioned with its pair."
+      ],
+      "availability": "candidate",
+      "domain": "D",
+      "downstream": [],
+      "failure_modes": [
+        {
+          "failure": "Missing or outdated input",
+          "response": "Block dependent work and acquire the authoritative asset."
+        },
+        {
+          "failure": "Unsupported specialist or standard claim",
+          "response": "Mark unvalidated and request the relevant tool or specialist."
+        },
+        {
+          "failure": "Repeated failed attempt",
+          "response": "Change path at second failure; root-cause table at third; escalate at fourth."
+        }
+      ],
+      "group": "ui",
+      "id": "ui-finesse-terminology",
+      "inputs": [
+        "task",
+        "goals",
+        "constraints"
+      ],
+      "limits": "术语检索方法已提供：142 条本地词表（web/h5/motion/mp/base 五卷）、按用户原话反向检索、H5 陷阱配对、.finesse/lexicon.md 术语对齐表。⚠ **零网络依赖**，词表不上游更新时不会变。⚠ 上游约束「每条术语必须可追溯到用户本轮原话」——找不到触发词就不许提，宁可不说。 Portable release: specialist Skill is reference-only/not redistributed; obtain and verify a licensed provider before use.",
+      "outputs": [
+        {
+          "format": "project-owned file",
+          "id": "result",
+          "purpose": "ui-finesse-terminology result linked to task and acceptance evidence"
+        }
+      ],
+      "provider": null,
+      "resources": [],
+      "scenarios": [
+        "Turn a vague UI description into precise design terms by looking the user's own words up in the local web/H5 vocabulary, and pair up the H5 traps."
+      ],
+      "triggers": [
+        "finesse-term",
+        "interaction terminology",
+        "H5 trap"
+      ],
+      "upstream": [],
+      "workflow": [
+        "Read only the task and declared authoritative inputs.",
+        "Apply ui-finesse-terminology within the current confirmed scope; label missing facts.",
+        "Produce the declared result, verify it, and link current claims before handoff."
+      ]
+    },
+    {
+      "acceptance": [
+        "The spec names the field behind every first-screen line, who writes it, and what the page shows on day one with no data."
+      ],
+      "availability": "candidate",
+      "domain": "D",
+      "downstream": [],
+      "failure_modes": [
+        {
+          "failure": "Missing or outdated input",
+          "response": "Block dependent work and acquire the authoritative asset."
+        },
+        {
+          "failure": "Unsupported specialist or standard claim",
+          "response": "Mark unvalidated and request the relevant tool or specialist."
+        },
+        {
+          "failure": "Repeated failed attempt",
+          "response": "Change path at second failure; root-cause table at third; escalate at fourth."
+        }
+      ],
+      "group": "requirements",
+      "id": "ui-finesse-brief",
+      "inputs": [
+        "task",
+        "goals",
+        "constraints"
+      ],
+      "limits": "需求前置方法已提供：一句话想法 → .workbench/spec.md（purpose/roles/主对象/首屏/模块页面树/数据模型）、十一类 workbench 结构、hook 工程。⚠ **只定义网页，不写界面**，交付物交给 finesse-ui / Cursor / v0 或人。⚠ **规格质量取决于用户对那两个结构化问题的回答**；回答不足则规格不成立。 Portable release: specialist Skill is reference-only/not redistributed; obtain and verify a licensed provider before use.",
+      "outputs": [
+        {
+          "format": "project-owned file",
+          "id": "result",
+          "purpose": "ui-finesse-brief result linked to task and acceptance evidence"
+        }
+      ],
+      "provider": null,
+      "resources": [],
+      "scenarios": [
+        "Define a web product before any interface is written: produce a .workbench/spec.md with purpose, roles, the daily first-screen line, module page trees and the data model."
+      ],
+      "triggers": [
+        "finesse-brief",
+        "workbench spec",
+        "define before building"
+      ],
+      "upstream": [],
+      "workflow": [
+        "Read only the task and declared authoritative inputs.",
+        "Apply ui-finesse-brief within the current confirmed scope; label missing facts.",
+        "Produce the declared result, verify it, and link current claims before handoff."
+      ]
     }
   ],
   "providers": [
@@ -4224,6 +4383,21 @@
       "bundled": "skills/product-catalog-publishing",
       "id": "catalog",
       "skill": "product-catalog-publishing"
+    },
+    {
+      "bundled": "",
+      "id": "finesse-ui",
+      "skill": "finesse-ui"
+    },
+    {
+      "bundled": "",
+      "id": "finesse-term",
+      "skill": "finesse-term"
+    },
+    {
+      "bundled": "",
+      "id": "finesse-brief",
+      "skill": "finesse-brief"
     }
   ],
   "schema": "agentos-skill-registry-v1",

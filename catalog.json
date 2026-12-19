@@ -256,7 +256,7 @@
       "name": "activate",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "516f94375d10",
+      "source_id": "43b0218efeb7",
       "state": "reference_only"
     },
     {
@@ -329,6 +329,22 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "ee622613e897",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "add-python-version-support",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "a18717010681",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "add-python-version-support",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "96cd0e026444",
       "state": "reference_only"
     },
     {
@@ -456,6 +472,22 @@
       "name": "address-pr-comments",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "57cb49a36097",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "address-pr-comments",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "7140bc08c555",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "address-pr-comments",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "2db492094996",
       "state": "reference_only"
     },
@@ -496,7 +528,15 @@
       "name": "address-pr-comments",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "1609f8a3e6b8",
+      "source_id": "805849261915",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "address-pr-comments",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "50d25cb3f2f4",
       "state": "reference_only"
     },
     {
@@ -680,7 +720,7 @@
       "name": "agent-customization",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "11033fd4d5c3",
+      "source_id": "85d37eab242a",
       "state": "reference_only"
     },
     {
@@ -1069,6 +1109,14 @@
     },
     {
       "license": "unknown",
+      "name": "agent-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "54a31c446339",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "agentic-edge-cua-engineer",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -1089,6 +1137,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "951acc21e0e1",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "agentos-governance",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "7e90c6a4f066",
       "state": "reference_only"
     },
     {
@@ -1512,6 +1568,22 @@
       "name": "analyze-prompt",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "744da1ebf6d2",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "analyze-prompt",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "dcb5d44f841e",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "analyze-prompt",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "32417c41d8d0",
       "state": "reference_only"
     },
@@ -1617,6 +1689,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "489cba0889df",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "app-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "0cc28540fb5d",
       "state": "reference_only"
     },
     {
@@ -1737,6 +1817,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "da1c81c5f81f",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "asset-space",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "b31a998b328b",
       "state": "reference_only"
     },
     {
@@ -2113,7 +2201,7 @@
       "name": "blender-h3-dcc",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "e46f0258a07b",
+      "source_id": "66676897ba7d",
       "state": "reference_only"
     },
     {
@@ -2377,7 +2465,7 @@
       "name": "browser-use",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "b8a7ad6df8e1",
+      "source_id": "f3c31a19c87d",
       "state": "reference_only"
     },
     {
@@ -2534,6 +2622,14 @@
     },
     {
       "license": "unknown",
+      "name": "bunny-task",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "061780f7d267",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "business-strategist",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -2674,6 +2770,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "a1fc6909735f",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "canvas-use",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "ee3b7037f73c",
       "state": "reference_only"
     },
     {
@@ -3025,7 +3129,7 @@
       "name": "chronicle",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "d0614a97ddaf",
+      "source_id": "d91430e624dd",
       "state": "reference_only"
     },
     {
@@ -3066,6 +3170,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "f12a44971fcf",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "classics-narrator",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "56fc45ead481",
       "state": "reference_only"
     },
     {
@@ -3481,7 +3593,7 @@
       "name": "computer-use",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "5419216a6f6f",
+      "source_id": "2fd64b413dab",
       "state": "reference_only"
     },
     {
@@ -3582,22 +3694,6 @@
     },
     {
       "license": "unknown",
-      "name": "contract-review",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "b920b263ab97",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "contract-review",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "837593fbe291",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
       "name": "contradictory-findings-resolver",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -3617,7 +3713,7 @@
       "name": "control-in-app-browser",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "604081da72b0",
+      "source_id": "9bf3d35ef592",
       "state": "reference_only"
     },
     {
@@ -3625,7 +3721,7 @@
       "name": "control-in-app-browser",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "9bf3d35ef592",
+      "source_id": "3d34a9a72859",
       "state": "reference_only"
     },
     {
@@ -3681,7 +3777,7 @@
       "name": "create-agent",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "ee4dfa0d8ba9",
+      "source_id": "d934ea7b4a40",
       "state": "reference_only"
     },
     {
@@ -3689,7 +3785,7 @@
       "name": "create-agent",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "d934ea7b4a40",
+      "source_id": "4ac2335dbacd",
       "state": "reference_only"
     },
     {
@@ -3697,7 +3793,23 @@
       "name": "create-canvas",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "c16d88f8caf2",
+      "source_id": "0c30053edb92",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "create-canvas",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "56d590c60982",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "create-canvas",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "d199b2214acb",
       "state": "reference_only"
     },
     {
@@ -3777,7 +3889,7 @@
       "name": "create-hook",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "13cb33bfe743",
+      "source_id": "61d3d7ef66d4",
       "state": "reference_only"
     },
     {
@@ -3785,7 +3897,7 @@
       "name": "create-instructions",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "b16a2a3097b7",
+      "source_id": "f138d59f9ee4",
       "state": "reference_only"
     },
     {
@@ -3833,7 +3945,7 @@
       "name": "create-prompt",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "a3710d66a008",
+      "source_id": "05f88f5cf8eb",
       "state": "reference_only"
     },
     {
@@ -3905,6 +4017,22 @@
       "name": "create-pull-request",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "f3adbaf1cf7c",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "create-pull-request",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "b7eb08bf8efd",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "create-pull-request",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "1beac3688626",
       "state": "reference_only"
     },
@@ -3937,7 +4065,15 @@
       "name": "create-pull-request",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "4dbd743d7861",
+      "source_id": "90e2c5868b14",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "create-pull-request",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "528c99069ee9",
       "state": "reference_only"
     },
     {
@@ -3993,7 +4129,7 @@
       "name": "create-skill",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "79db4561e0c6",
+      "source_id": "3a08e95af0f5",
       "state": "reference_only"
     },
     {
@@ -4158,6 +4294,14 @@
     },
     {
       "license": "unknown",
+      "name": "cron-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "a8bc1b342b4e",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "cross-platform-paths",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -4169,7 +4313,7 @@
       "name": "cross-platform-paths",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "052c6fa9a95f",
+      "source_id": "067a836634b2",
       "state": "reference_only"
     },
     {
@@ -4326,26 +4470,10 @@
     },
     {
       "license": "unknown",
-      "name": "dd-workpapers",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "aad5935a7e38",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "dd-workpapers",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "2fc6ffa0a6f5",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
       "name": "deactivate",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "e5f1b51b7c29",
+      "source_id": "18fee40f42aa",
       "state": "reference_only"
     },
     {
@@ -4361,7 +4489,7 @@
       "name": "debug-failing-test",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "721fc58bb4ff",
+      "source_id": "48266eeec4da",
       "state": "reference_only"
     },
     {
@@ -4729,7 +4857,7 @@
       "name": "doctor",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "1d8e64701f2b",
+      "source_id": "37685568836b",
       "state": "reference_only"
     },
     {
@@ -4769,6 +4897,14 @@
       "name": "docx",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "fc346d03e530",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "docx",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "0f48250f96dc",
       "state": "reference_only"
     },
@@ -4786,14 +4922,6 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "d64dbc6004e3",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "docx",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "fc346d03e530",
       "state": "reference_only"
     },
     {
@@ -4906,6 +5034,22 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "2b063a2ab76d",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "drop-python-version-support",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "92a8ccc39c1a",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "drop-python-version-support",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "113ab48c161c",
       "state": "reference_only"
     },
     {
@@ -6369,6 +6513,22 @@
     },
     {
       "license": "unknown",
+      "name": "event-trace",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "c3ebb110aec2",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "event-trace",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "98ccaf074ec9",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "evidence-report-engineering",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -6541,6 +6701,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "f460c553d8b2",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "extension-creator",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "4f94ad75ab12",
       "state": "reference_only"
     },
     {
@@ -6849,6 +7017,30 @@
     },
     {
       "license": "unknown",
+      "name": "find-skills",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "74ca9cf9db2f",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "find-skills",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "bea221433ffc",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "find-skills",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "4641f98b80f7",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "finding-discovery",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -6869,6 +7061,30 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "5ac6b15d8e35",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "finesse-brief",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "140aa25f8069",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "finesse-term",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "af8a63a74726",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "finesse-ui",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "76936088f19f",
       "state": "reference_only"
     },
     {
@@ -7084,6 +7300,22 @@
       "name": "fix-customization-evaluation-diagnostics",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "7ea28affe8c3",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "fix-customization-evaluation-diagnostics",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "aaeeac0368d8",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "fix-customization-evaluation-diagnostics",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "8c5a0de3ec36",
       "state": "reference_only"
     },
@@ -7268,6 +7500,22 @@
       "name": "form-github-search-query",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "0d0d48e07ca1",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "form-github-search-query",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "c91a8f1d0c66",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "form-github-search-query",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "bdbceefeddd0",
       "state": "reference_only"
     },
@@ -7308,7 +7556,15 @@
       "name": "form-github-search-query",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "b2188a017b24",
+      "source_id": "dc131bee8543",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "form-github-search-query",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "f386d95e78c1",
       "state": "reference_only"
     },
     {
@@ -7564,7 +7820,7 @@
       "name": "generate-snapshot",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "f9d9c80e19e3",
+      "source_id": "a8d55e355ea2",
       "state": "reference_only"
     },
     {
@@ -7573,6 +7829,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "642dcfecafff",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "generativeui",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "200a7b6a7a30",
       "state": "reference_only"
     },
     {
@@ -8005,6 +8269,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "3b4b23e60d4e",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "guard-safety-critical-motion",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "f752141305f3",
       "state": "reference_only"
     },
     {
@@ -8587,18 +8859,18 @@
     },
     {
       "license": "unknown",
-      "name": "image-creator",
+      "name": "im-routing",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "1c0ba727b563",
+      "source_id": "dc952f2c7953",
       "state": "reference_only"
     },
     {
       "license": "unknown",
-      "name": "image-generation",
+      "name": "image-creator",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "d8d9616f8d6f",
+      "source_id": "1c0ba727b563",
       "state": "reference_only"
     },
     {
@@ -8617,6 +8889,14 @@
       "reason": "Readable content was inventoried, but standard Skill identity metadata is absent; do not route or redistribute as a Skill.",
       "source_category": "project",
       "source_id": "84ce591dc6fe",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "image-generation",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "b34fbaa3b097",
       "state": "reference_only"
     },
     {
@@ -8720,7 +9000,7 @@
       "name": "init",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "b0dfa7d583bd",
+      "source_id": "b7247bac9e62",
       "state": "reference_only"
     },
     {
@@ -9470,22 +9750,6 @@
     },
     {
       "license": "unknown",
-      "name": "litigation-visual",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "c264767a214d",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "litigation-visual",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "0596bb685471",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
       "name": "llm-call",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -9506,14 +9770,6 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "9ad21a8b3d74",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "llm-wiki",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "17a2b0d04727",
       "state": "reference_only"
     },
     {
@@ -10053,6 +10309,14 @@
       "state": "reference_only"
     },
     {
+      "license": "unknown",
+      "name": "match-settings-to-the-task",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "vendor",
+      "source_id": "9e053836c1c0",
+      "state": "reference_only"
+    },
+    {
       "kind": "unregistered_skill",
       "license": "unknown",
       "name": "materials-project",
@@ -10076,14 +10340,6 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "6390f0b0a1d4",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "mavis",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "2b77a4ce946c",
       "state": "reference_only"
     },
     {
@@ -10124,6 +10380,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "186ba3690c85",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "mcp-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "aee391e976e9",
       "state": "reference_only"
     },
     {
@@ -10244,6 +10508,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "0d887c5fc198",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "memory-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "4589f35d8c3c",
       "state": "reference_only"
     },
     {
@@ -10435,6 +10707,30 @@
       "name": "migrate-customizations",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "3824410351be",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "migrate-customizations",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "2a619ae6815b",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "migrate-customizations",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "cd886c7cafb2",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "migrate-customizations",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "d0b4072941bd",
       "state": "reference_only"
     },
@@ -10532,14 +10828,6 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "7f7d1d49dc87",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "migrate-customizations",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "e6ecb314ea23",
       "state": "reference_only"
     },
     {
@@ -11884,6 +12172,14 @@
     },
     {
       "license": "unknown",
+      "name": "panel-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "90146230de6a",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "paper-to-claim-verifier",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -11967,15 +12263,7 @@
       "name": "pdf",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "120c4e0aa428",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "pdf",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "1ad08f6b7a89",
+      "source_id": "df7e37719d71",
       "state": "reference_only"
     },
     {
@@ -12000,6 +12288,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "vendor",
       "source_id": "23ce91d6b4df",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pdf",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "1ad08f6b7a89",
       "state": "reference_only"
     },
     {
@@ -12527,14 +12823,6 @@
       "name": "pptx",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "858cfedc2022",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "pptx",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
       "source_id": "16814135aa83",
       "state": "reference_only"
     },
@@ -12544,6 +12832,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "988e904b9e92",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pptx",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "d38d0d99719c",
       "state": "reference_only"
     },
     {
@@ -12682,6 +12978,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "3981813fbb29",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "product-engineering-team",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "881d5bb8d1f1",
       "state": "reference_only"
     },
     {
@@ -13142,6 +13446,22 @@
       "name": "pylance-docs",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "c6058cf31381",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pylance-docs",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "16789025cab6",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pylance-docs",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "6dc779a89aa7",
       "state": "reference_only"
     },
@@ -13263,6 +13583,22 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "65ba0dc681e6",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pylance-python-profiling",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "a9537bb50bbb",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pylance-python-profiling",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "5903564169b0",
       "state": "reference_only"
     },
     {
@@ -13398,6 +13734,22 @@
       "name": "pylance-refactoring",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "2a1ee194ada8",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pylance-refactoring",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "d6c849114ce8",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "pylance-refactoring",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "9918804db139",
       "state": "reference_only"
     },
@@ -13511,6 +13863,22 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "c7e5f473084a",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-add-type-annotations",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "4185bd1ceac3",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-add-type-annotations",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "0a565e0c87a6",
       "state": "reference_only"
     },
     {
@@ -13654,6 +14022,22 @@
       "name": "python-fact-grounded-coding",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "ea14d4266e87",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-fact-grounded-coding",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "19d7b9494995",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-fact-grounded-coding",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "37c6e977f183",
       "state": "reference_only"
     },
@@ -13710,7 +14094,7 @@
       "name": "python-manager-discovery",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "c7979e07eca2",
+      "source_id": "4bcecdfcbbbe",
       "state": "reference_only"
     },
     {
@@ -13799,6 +14183,22 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "355a479dd31c",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-type-inference",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "45e1ee112e7e",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-type-inference",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "8a8526626c28",
       "state": "reference_only"
     },
     {
@@ -13911,6 +14311,22 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "b4539a29b1c2",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-write-stubs",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "b397ff0e94a4",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "python-write-stubs",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "906b03d6d5c7",
       "state": "reference_only"
     },
     {
@@ -14102,7 +14518,7 @@
       "name": "record-video",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "ffbfb37217cd",
+      "source_id": "8676332d018e",
       "state": "reference_only"
     },
     {
@@ -14571,7 +14987,7 @@
       "name": "run-e2e-tests",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "396f5168f902",
+      "source_id": "f503ec0e2fb7",
       "state": "reference_only"
     },
     {
@@ -14579,7 +14995,7 @@
       "name": "run-integration-tests",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "8a991d62358f",
+      "source_id": "5760287ffe19",
       "state": "reference_only"
     },
     {
@@ -14595,7 +15011,7 @@
       "name": "run-pre-commit-checks",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "d86c9b676278",
+      "source_id": "848e25c002db",
       "state": "reference_only"
     },
     {
@@ -14611,7 +15027,7 @@
       "name": "run-smoke-tests",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "663e8eb489b9",
+      "source_id": "3989f9a5d6e1",
       "state": "reference_only"
     },
     {
@@ -14748,6 +15164,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "aa67958d7ecc",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "same-source-stream-consistency",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "aa33b0c0d5b7",
       "state": "reference_only"
     },
     {
@@ -15050,14 +15474,6 @@
     },
     {
       "license": "unknown",
-      "name": "sentiment-search",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "e42c83510be2",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
       "name": "sentry",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -15074,6 +15490,22 @@
     },
     {
       "license": "unknown",
+      "name": "session-dispatch",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "fa04f1fd38b0",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "session-manage",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "7f69a0a50efa",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "session-report",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -15085,7 +15517,7 @@
       "name": "settings-precedence",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "09bc50ac1124",
+      "source_id": "5340966724cd",
       "state": "reference_only"
     },
     {
@@ -15461,6 +15893,22 @@
       "name": "show-github-search-result",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "36f462b5dbef",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "show-github-search-result",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "4f40414a6a98",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "show-github-search-result",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "29c76e86ae21",
       "state": "reference_only"
     },
@@ -15501,7 +15949,39 @@
       "name": "show-github-search-result",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "7a6fb233a0df",
+      "source_id": "a8c878823fec",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "show-github-search-result",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "da20325ad2ea",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "sidebar-project",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "783ab130b071",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "sidebar-section",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "255869cfd256",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "sidebar-view",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "77164e6b6a33",
       "state": "reference_only"
     },
     {
@@ -15556,14 +16036,6 @@
       "license": "unknown",
       "name": "skill-creator",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "vendor",
-      "source_id": "740e261019ef",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "skill-creator",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "3d8d3d5e48df",
       "state": "reference_only"
@@ -15574,6 +16046,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "c918c3bdf36a",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "skill-creator",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "vendor",
+      "source_id": "740e261019ef",
       "state": "reference_only"
     },
     {
@@ -15638,6 +16118,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "vendor",
       "source_id": "be2f96beccac",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "skill-management",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "59f045d92e34",
       "state": "reference_only"
     },
     {
@@ -15742,6 +16230,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "shared",
       "source_id": "cc83b19ce81a",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "space",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "35f1cfa77bf6",
       "state": "reference_only"
     },
     {
@@ -16042,14 +16538,6 @@
     },
     {
       "license": "unknown",
-      "name": "stock-dossier",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "2d8a99f90e0c",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
       "name": "stock-financial-analysis",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -16285,6 +16773,22 @@
       "name": "suggest-fix-issue",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "39549cac45d8",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "suggest-fix-issue",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "ae2da3aa8d9c",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "suggest-fix-issue",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "074bd1ea287b",
       "state": "reference_only"
     },
@@ -16325,7 +16829,15 @@
       "name": "suggest-fix-issue",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "e074f2c6e7bb",
+      "source_id": "073b25d53ffb",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "suggest-fix-issue",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "8793169863bf",
       "state": "reference_only"
     },
     {
@@ -16421,6 +16933,22 @@
       "name": "summarize-github-issue-pr-notification",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
+      "source_id": "8fbd2643a409",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "summarize-github-issue-pr-notification",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "ccbbde819c7b",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "summarize-github-issue-pr-notification",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
       "source_id": "6111f19ede2d",
       "state": "reference_only"
     },
@@ -16453,7 +16981,15 @@
       "name": "summarize-github-issue-pr-notification",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "e014a32468a1",
+      "source_id": "79b0910a21f3",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "summarize-github-issue-pr-notification",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "d2811e550690",
       "state": "reference_only"
     },
     {
@@ -17338,22 +17874,6 @@
     },
     {
       "license": "unknown",
-      "name": "tianyancha",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "1291ff60765a",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
-      "name": "tianyancha",
-      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
-      "source_category": "project",
-      "source_id": "91149919ee61",
-      "state": "reference_only"
-    },
-    {
-      "license": "unknown",
       "name": "tolerance-analyst",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -17669,7 +18189,7 @@
       "name": "troubleshoot",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "16197274f4b8",
+      "source_id": "250d14025812",
       "state": "reference_only"
     },
     {
@@ -18138,6 +18658,14 @@
     },
     {
       "license": "unknown",
+      "name": "typescript-build-references",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "d65b141d085f",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "typescript-data-visualization-engineering",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -18146,10 +18674,34 @@
     },
     {
       "license": "unknown",
+      "name": "typescript-publish-types",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "b56dd9a5724b",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "typescript-setup",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "e7829b8b254c",
+      "source_id": "e1b532cb31bc",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "typescript-setup",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "c34fe1ae9eac",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "typescript-setup",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "b2135e2df174",
       "state": "reference_only"
     },
     {
@@ -18182,6 +18734,14 @@
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
       "source_id": "1cb1ea00f67d",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
+      "name": "typescript-strict",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "0ed8952c2f94",
       "state": "reference_only"
     },
     {
@@ -18221,7 +18781,7 @@
       "name": "typescript-update",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "8765e455c226",
+      "source_id": "3c137f5f6809",
       "state": "reference_only"
     },
     {
@@ -19026,14 +19586,14 @@
       "state": "reference_only"
     },
     {
-      "digest": "84fcf624b20f7db87c7abf43052d422f8dbe55ee70714adb03200a24cf5adb33",
+      "digest": "302633e5a675dc730c4fc44a2ed0e995bfa4c27a448cd578be00e1fb46315c10",
       "export": "governance/AgentOS/skills/visual-asset-production",
       "files": {
-        "SKILL.md": "9f337fbbff86ff8ab0f2380662a31ebe50bec9026fc429909c7933fbf70aa7ca",
+        "SKILL.md": "8734d82e5b650dca29a2f332d3a031a88c70a83d37594c15bd758d7aacf6a3bb",
         "assets/templates/dfm-spec-sheet.json": "9014b847299023a6c07e2919bb7c6b1849fe0740def61f7ff1531dad3f33b85f",
         "assets/templates/info-layer-template.json": "f87d33c7beb4d3eb589923eab37515fbc4f2d2cda75ac01eff847b4e5453143d",
         "assets/templates/subject-template.md": "04106a0de8fc8b8dfc172fd4749b5d21c2b81675bcd49ccec91596d436089559",
-        "references/dfm-panel-grammar.md": "01e52ff591143f0fa4f6abc806ba12e78cc444b1dea0cf4016449de120facb0b",
+        "references/dfm-panel-grammar.md": "09d9ffd62cfe0dc7591f23c43abf949e2537eb8c06cd1066c0c562de3bf33140",
         "references/iso-primitives.md": "6e04ff26d418b78ef22071ad461e3408bd28a704ac29d24be73e76b80fc76c97",
         "references/pipeline.md": "7e24adf6e23be8e1f0a7698a89511802591238c60ed941697dd52924849dc9c8",
         "references/qa-gates.md": "4991da9bf05d0412ce03224b5f2801092893e2a8b532c70784e7719d8458213e",
@@ -19049,16 +19609,7 @@
         "LICENSE"
       ],
       "name": "visual-asset-production",
-      "omitted_runtime_assets": [
-        {
-          "file": "assets/samples/dfm-panel-sample-en.png",
-          "reason": "Binary/privacy review not included in text-only first release"
-        },
-        {
-          "file": "assets/samples/dfm-panel-sample-zh.png",
-          "reason": "Binary/privacy review not included in text-only first release"
-        }
-      ],
+      "omitted_runtime_assets": [],
       "provenance": "Owner-authored maintained source; explicit public MIT authorization 2026-10-25. This is a portable text edition, not a byte-identical local installation.",
       "source_category": "project",
       "source_id": "5c737c68971a",
@@ -19761,6 +20312,14 @@
     },
     {
       "license": "unknown",
+      "name": "windows-tool-bootstrap",
+      "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
+      "source_category": "project",
+      "source_id": "14b22534456c",
+      "state": "reference_only"
+    },
+    {
+      "license": "unknown",
       "name": "workers-best-practices",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
@@ -19806,7 +20365,7 @@
       "name": "write-h3-prompts",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
       "source_category": "project",
-      "source_id": "0958141320cc",
+      "source_id": "5638f1cd23f8",
       "state": "reference_only"
     },
     {
@@ -20038,24 +20597,6 @@
       "state": "reference_only"
     },
     {
-      "kind": "unregistered_skill",
-      "license": "unknown",
-      "name": "yuandian-law",
-      "reason": "Readable content was inventoried, but standard Skill identity metadata is absent; do not route or redistribute as a Skill.",
-      "source_category": "project",
-      "source_id": "de85d66f3fd4",
-      "state": "reference_only"
-    },
-    {
-      "kind": "unregistered_skill",
-      "license": "unknown",
-      "name": "yuandian-law",
-      "reason": "Readable content was inventoried, but standard Skill identity metadata is absent; do not route or redistribute as a Skill.",
-      "source_category": "project",
-      "source_id": "c5b5428e3d90",
-      "state": "reference_only"
-    },
-    {
       "license": "unknown",
       "name": "zk-steward",
       "reason": "Redistribution rights or complete source integrity not established; obtain from original provider.",
@@ -20112,5 +20653,5 @@
       "state": "reference_only"
     }
   ],
-  "source_count": 2488
+  "source_count": 2557
 }

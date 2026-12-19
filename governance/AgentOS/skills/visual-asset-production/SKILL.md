@@ -133,7 +133,7 @@ python <skill>/scripts/dfm_panel.py --spec dfm_spec.json --facts facts.md --gate
 - 主体描述模板：[assets/templates/subject-template.md](assets/templates/subject-template.md)
 - 信息层模板：[assets/templates/info-layer-template.json](assets/templates/info-layer-template.json)
 - **DFM 规范契约模板**：[assets/templates/dfm-spec-sheet.json](assets/templates/dfm-spec-sheet.json)
-- **面板样板**：[assets/samples/dfm-panel-sample-zh.png](assets/samples/dfm-panel-sample-zh.png)
+- **面板样板**：本版本不随包携带样板图（二进制资产不进入文本版）；样板由 `scripts/dfm_panel.py` 按上面的契约模板生成。
 
 ## 7. 常见失败及处理
 

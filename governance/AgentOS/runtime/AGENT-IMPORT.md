@@ -33,6 +33,12 @@ must read it before doing work.
    并**默认使用 AI 专用浏览器**（`bin/ai_browser.py start`，独立 profile / 端口 9418 / 离屏 / 反限速），
    **绝不启动、注入或结束用户自己的浏览器**；结束只按端口精确关进程。
    需要用户当场操作时才用用户可见界面（内置浏览器面板）。
+9c. **凡涉及 PTC / Creo**：先读 `protocols/PTC-OFFLINE-POLICY.md`。
+   本机 Creo 使用**本地 license 的正式安装**（**不得称为"破解版/特别版"**），
+   **任何进程一律不得连接 PTC 官方域名**（`ptc.com` 及全部子域），
+   **不做**许可证破解或绕过许可检查，**不把官网当事实来源**；
+   对 `C:\Program Files\PTC` 与 `C:\PTC\License` **零写入**、不运行 `protk_unlock`；
+   Creo 能力面以**本机安装目录 + 本机离线文档 + 本机注册表实测 + 本机既有资产**为准。
 10. The project's .agentos/project.json, active task and latest checkpoint.
 11. The project's .agentos/evidence/claims.jsonl, when present.
 12. AgentOS/protocols/DELEGATED-AUTONOMY.md,

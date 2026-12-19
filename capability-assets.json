@@ -248,11 +248,11 @@
       "dependencies": [],
       "entry": "governance/AgentOS/skills/visual-asset-production/SKILL.md",
       "hashes": {
-        "governance/AgentOS/skills/visual-asset-production/SKILL.md": "9f337fbbff86ff8ab0f2380662a31ebe50bec9026fc429909c7933fbf70aa7ca",
+        "governance/AgentOS/skills/visual-asset-production/SKILL.md": "8734d82e5b650dca29a2f332d3a031a88c70a83d37594c15bd758d7aacf6a3bb",
         "governance/AgentOS/skills/visual-asset-production/assets/templates/dfm-spec-sheet.json": "9014b847299023a6c07e2919bb7c6b1849fe0740def61f7ff1531dad3f33b85f",
         "governance/AgentOS/skills/visual-asset-production/assets/templates/info-layer-template.json": "f87d33c7beb4d3eb589923eab37515fbc4f2d2cda75ac01eff847b4e5453143d",
         "governance/AgentOS/skills/visual-asset-production/assets/templates/subject-template.md": "04106a0de8fc8b8dfc172fd4749b5d21c2b81675bcd49ccec91596d436089559",
-        "governance/AgentOS/skills/visual-asset-production/references/dfm-panel-grammar.md": "01e52ff591143f0fa4f6abc806ba12e78cc444b1dea0cf4016449de120facb0b",
+        "governance/AgentOS/skills/visual-asset-production/references/dfm-panel-grammar.md": "09d9ffd62cfe0dc7591f23c43abf949e2537eb8c06cd1066c0c562de3bf33140",
         "governance/AgentOS/skills/visual-asset-production/references/iso-primitives.md": "6e04ff26d418b78ef22071ad461e3408bd28a704ac29d24be73e76b80fc76c97",
         "governance/AgentOS/skills/visual-asset-production/references/pipeline.md": "7e24adf6e23be8e1f0a7698a89511802591238c60ed941697dd52924849dc9c8",
         "governance/AgentOS/skills/visual-asset-production/references/qa-gates.md": "4991da9bf05d0412ce03224b5f2801092893e2a8b532c70784e7719d8458213e",

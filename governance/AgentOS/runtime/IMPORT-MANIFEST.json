@@ -105,6 +105,15 @@
       "authoring-storage-routing": [
         "km-authoring-routing"
       ],
+      "finesse-brief": [
+        "ui-finesse-brief"
+      ],
+      "finesse-term": [
+        "ui-finesse-terminology"
+      ],
+      "finesse-ui": [
+        "ui-finesse-craft"
+      ],
       "metal-process-engineering": [
         "hw-dfm",
         "mech-dfma",

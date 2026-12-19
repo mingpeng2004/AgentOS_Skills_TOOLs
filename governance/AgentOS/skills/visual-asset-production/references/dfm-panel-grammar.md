@@ -2,7 +2,7 @@
 
 > 一条设计规范 = **一张图 + 要点清单 + 机理理由 + 失败模式**。少任何一项都算未完成。
 > 工具：`scripts/dfm_panel.py`（装配 + 门禁）、`scripts/iso_render.py`（等轴测实体）。
-> 样板：`assets/samples/dfm-panel-sample-zh.png` / `-en.png`，契约样例：`assets/templates/dfm-spec-sheet.json`。
+> 契约样例：`assets/templates/dfm-spec-sheet.json`；本版本不随包携带样板图（二进制资产不进入文本版）。
 
 ## 1. 只有一种图不合格：骨架图
 

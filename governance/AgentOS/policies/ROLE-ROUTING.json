@@ -401,6 +401,204 @@
         "需要真实硬件或现场验收"
       ],
       "authority": "Verifies the assembled system. Software delivery and physical acceptance are reported separately."
+    },
+    {
+      "id": "PM",
+      "role_card": "ming-pm",
+      "title": "项目统筹",
+      "description": "把产品目标落成 WBS 与里程碑，维护关键路径、风险登记与决策台账；守住契约域边界与升级纪律，不做技术结论。",
+      "required_capabilities": [
+        "plan-decompose",
+        "plan-wbs",
+        "plan-gate",
+        "plan-risk",
+        "plan-rolling",
+        "km-decision-log"
+      ],
+      "default_assignee": "ming-systems",
+      "triggers": [
+        "计划",
+        "排期",
+        "里程碑",
+        "WBS",
+        "关键路径",
+        "风险登记",
+        "进度",
+        "go/no-go",
+        "项目管理",
+        "协调资源",
+        "决策台账",
+        "复盘排期"
+      ],
+      "priority": 90,
+      "escalation": [
+        "pending 契约域到期未确认且阻塞关键路径",
+        "跨学科资源冲突无法自行收敛",
+        "进度偏差需要业主取舍范围/质量/时间"
+      ],
+      "authority": "Owns plan, risk register and decision ledger. Does not sign technical conclusions."
+    },
+    {
+      "id": "MD",
+      "role_card": "ming-md",
+      "title": "机械设计",
+      "description": "结构方案、公差链、GD&T、DFM/DFA、材料工艺与寿命估算；每个尺寸可溯源、每个公差可复算。",
+      "required_capabilities": [
+        "mech-dfma",
+        "mech-tolerance",
+        "mech-gdt",
+        "mech-sim",
+        "mfg-npi"
+      ],
+      "default_assignee": "ming-systems",
+      "triggers": [
+        "机械",
+        "结构",
+        "公差",
+        "GD&T",
+        "DFM",
+        "DFA",
+        "机架",
+        "导向",
+        "刚度",
+        "强度",
+        "装配",
+        "3D 模型",
+        "干涉",
+        "材料",
+        "工艺",
+        "疲劳",
+        "磨损",
+        "运动学",
+        "工装"
+      ],
+      "priority": 72,
+      "escalation": [
+        "机电接口参数与 EE/FW 冲突",
+        "仿真能力缺口影响关键结论",
+        "需要加工/装配等真实硬件动作"
+      ],
+      "authority": "Owns mechanical design and tolerance chain. Physical build is not this role's permission."
+    },
+    {
+      "id": "EE",
+      "role_card": "ming-ee",
+      "title": "电气/电子工程",
+      "description": "电源树、原理图、PCB、BOM、信号/电源完整性与电气安全；选型以数据手册为准，引脚以官方符号为准，网表随图重新导出。",
+      "required_capabilities": [
+        "hw-schematic-review",
+        "hw-drc",
+        "hw-si-pi",
+        "hw-dfm",
+        "hw-bom-audit"
+      ],
+      "default_assignee": "ming-systems",
+      "triggers": [
+        "原理图",
+        "PCB",
+        "电源",
+        "BOM",
+        "电气",
+        "电路",
+        "稳压",
+        "纹波",
+        "信号完整性",
+        "SI",
+        "PI",
+        "网表",
+        "ERC",
+        "DRC",
+        "引脚分配",
+        "传感器选型",
+        "EMC",
+        "接地",
+        "功耗"
+      ],
+      "priority": 72,
+      "escalation": [
+        "数据手册与既有设计冲突需改架构",
+        "上电/焊接/打样等真实硬件动作",
+        "信号完整性能力缺口影响高速设计结论"
+      ],
+      "authority": "Owns electrical design files and power-up audit. Power-up, soldering and production runs require owner confirmation."
+    },
+    {
+      "id": "FW",
+      "role_card": "ming-fw",
+      "title": "固件",
+      "description": "MCU 固件架构与实现：状态机、控制环、驱动层、通信协议、数据落盘；引脚/时钟契约以 EE 产物为唯一来源，控制律先主机侧验证。",
+      "required_capabilities": [
+        "emb-state-machine",
+        "emb-rtos-pattern",
+        "emb-hil",
+        "emb-misra",
+        "emb-lowpower"
+      ],
+      "default_assignee": "ming-systems",
+      "triggers": [
+        "固件",
+        "MCU",
+        "STM32",
+        "嵌入式",
+        "状态机",
+        "控制环",
+        "PID",
+        "中断",
+        "RTOS",
+        "驱动",
+        "BSP",
+        "bootloader",
+        "落盘",
+        "flash",
+        "烧录",
+        "HIL",
+        "实时",
+        "采样"
+      ],
+      "priority": 70,
+      "escalation": [
+        "引脚/时钟契约与 EE 产物矛盾",
+        "涉及烧录/上电/运动等真实硬件动作",
+        "存储介质或安全契约域 pending 阻塞实现"
+      ],
+      "authority": "Owns firmware implementation and host-side evidence. Flash, motion and power-on require owner confirmation."
+    },
+    {
+      "id": "SW",
+      "role_card": "ming-sw",
+      "title": "软件",
+      "description": "上位机/主机侧软件：通信栈、数据回传与解析、HMI、构建与门禁流水线；协议以 FW 规范为唯一来源，数据展现可回溯。",
+      "required_capabilities": [
+        "sw-tdd",
+        "sw-solid-clean",
+        "sw-ci-gate",
+        "sw-code-review",
+        "sw-threat-model"
+      ],
+      "default_assignee": "ming-systems",
+      "triggers": [
+        "上位机",
+        "HMI",
+        "软件",
+        "通信栈",
+        "解析",
+        "数据回传",
+        "流水线",
+        "CI",
+        "构建",
+        "导出",
+        "界面",
+        "应用",
+        "后端",
+        "前端"
+      ],
+      "priority": 70,
+      "escalation": [
+        "协议语义歧义需与 FW 收敛",
+        "涉及网络暴露/凭据/账户的功能",
+        "威胁建模能力缺口影响对外功能"
+      ],
+      "authority": "Owns host-side software and pipelines. Protocol semantics are defined by FW, not by SW."
     }
   ],
   "routing": {

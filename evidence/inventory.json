@@ -1,6 +1,16 @@
 {
   "declared_scope_exclusions": [
     {
+      "reason": "Client-side Magpie skill-router root added by the router upgrade: a generated link farm over the shared Skill library plus a generated router index. The library Skills are inventoried directly from their physical roots; the router root itself is a generated client entry, not an independent Skill source.",
+      "source_id": "cf86fec85d02",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie skill-router root added by the router upgrade: a generated link farm over the shared Skill library plus a generated router index. The library Skills are inventoried directly from their physical roots; the router root itself is a generated client entry, not an independent Skill source.",
+      "source_id": "878476db107f",
+      "state": "explicitly_excluded"
+    },
+    {
       "reason": "Codex embedded webview cache/crash/telemetry profile data; excluded from project learning and Skill inventory to protect private client state.",
       "source_id": "8909f9d3f027",
       "state": "explicitly_excluded"
@@ -21,6 +31,46 @@
       "state": "explicitly_excluded"
     },
     {
+      "reason": "Client-side Magpie router stub for an existing Skill: a redirect SKILL.md that carries no independent Skill content. The canonical Skill source is inventoried directly from its physical root.",
+      "source_id": "b5607d64d9db",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie router stub for an existing Skill: a redirect SKILL.md that carries no independent Skill content. The canonical Skill source is inventoried directly from its physical root.",
+      "source_id": "4a89c85872ea",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie router stub for an existing Skill: a redirect SKILL.md that carries no independent Skill content. The canonical Skill source is inventoried directly from its physical root.",
+      "source_id": "0537b34012c4",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie skill-router root added by the router upgrade: a generated link farm over the shared Skill library plus a generated router index. The library Skills are inventoried directly from their physical roots; the router root itself is a generated client entry, not an independent Skill source.",
+      "source_id": "0238a9abca9a",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie router stub for an existing Skill: a redirect SKILL.md that carries no independent Skill content. The canonical Skill source is inventoried directly from its physical root.",
+      "source_id": "26618cf721dc",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie router stub for an existing Skill: a redirect SKILL.md that carries no independent Skill content. The canonical Skill source is inventoried directly from its physical root.",
+      "source_id": "5660ca2d67ab",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie router stub for an existing Skill: a redirect SKILL.md that carries no independent Skill content. The canonical Skill source is inventoried directly from its physical root.",
+      "source_id": "7c60371ab899",
+      "state": "explicitly_excluded"
+    },
+    {
+      "reason": "Client-side Magpie skill-router root added by the router upgrade: a generated link farm over the shared Skill library plus a generated router index. The library Skills are inventoried directly from their physical roots; the router root itself is a generated client entry, not an independent Skill source.",
+      "source_id": "aac1785ad6ef",
+      "state": "explicitly_excluded"
+    },
+    {
       "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
       "source_id": "9a623fb730b4",
       "state": "non_skill_link"
@@ -29,6 +79,11 @@
       "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
       "source_id": "21e3ccf37bc3",
       "state": "non_skill_link"
+    },
+    {
+      "reason": "Client-side Magpie skill-router root added by the router upgrade: a generated link farm over the shared Skill library plus a generated router index. The library Skills are inventoried directly from their physical roots; the router root itself is a generated client entry, not an independent Skill source.",
+      "source_id": "8d70cf569358",
+      "state": "explicitly_excluded"
     },
     {
       "reason": "Windows Known Folder media alias; personal media is outside Agent/Skill learning scope.",
@@ -46,6 +101,56 @@
       "state": "explicitly_excluded"
     },
     {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "415efa238375",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "caca49dd0e13",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "5fcd5107b409",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "2713c90e6871",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "3f6ff1fac08d",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "0bd9df708208",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "001366c83c07",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "23651c0836a2",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "818ae23fdfcb",
+      "state": "non_skill_link"
+    },
+    {
+      "reason": "A runtime link that is not a Skill source; outside the Skill inventory.",
+      "source_id": "0ad54dda05aa",
+      "state": "non_skill_link"
+    },
+    {
       "reason": "Legacy developer source root confirmed absent; active project roots are scanned separately.",
       "source_id": "6d9f855b8c21",
       "state": "optional_root_absent"
@@ -54,17 +159,12 @@
       "reason": "Legacy developer repository root confirmed absent; active project roots are scanned separately.",
       "source_id": "8f943416982e",
       "state": "optional_root_absent"
-    },
-    {
-      "reason": "Cursor-specific Skill directory absent; Cursor client/profile remains inventoried through its adapter and project rules.",
-      "source_id": "38a34cabce92",
-      "state": "optional_root_absent"
     }
   ],
   "learning_coverage": [
     {
       "directories_inspected": 2,
-      "files_inspected": 15,
+      "files_inspected": 16,
       "id": "maintenance-knowledge",
       "required": true,
       "state": "scanned"
@@ -155,8 +255,15 @@
     },
     {
       "directories_inspected": 1,
-      "files_inspected": 10,
+      "files_inspected": 20,
       "id": "project-61d7105f4a76-checkpoints",
+      "required": false,
+      "state": "scanned"
+    },
+    {
+      "directories_inspected": 1,
+      "files_inspected": 14,
+      "id": "project-1f87c756f359-checkpoints",
       "required": false,
       "state": "scanned"
     },
@@ -205,10 +312,11 @@
   ],
   "learning_coverage_complete": true,
   "legacy_installer": "Not distributed; use the preflight/backup/rollback tool.",
-  "lesson_records_inspected": 123,
+  "lesson_records_inspected": 129,
   "limits": "Inventory/file checks are not domain certification, client invocation, second-computer or future scheduler evidence.",
   "omitted_unauthorised_files": [],
   "omitted_unreviewed_files": [
+    "policies/ROLE-ROUTING.json.bak-20261123-210444",
     "policies/SKILL-REGISTRY.json.bak-20261122-152227",
     "policies/SKILL-REGISTRY.json.bak-20261122-153301"
   ],
@@ -224,6 +332,15 @@
       "authoring-storage-routing": [
         "km-authoring-routing"
       ],
+      "finesse-brief": [
+        "ui-finesse-brief"
+      ],
+      "finesse-term": [
+        "ui-finesse-terminology"
+      ],
+      "finesse-ui": [
+        "ui-finesse-craft"
+      ],
       "metal-process-engineering": [
         "hw-dfm",
         "mech-dfma",
@@ -237,14 +354,14 @@
       ]
     }
   },
-  "projects_inspected": 63,
+  "projects_inspected": 64,
   "scan_issues": [],
   "scope_complete": true,
-  "skill_sources": 2488,
+  "skill_sources": 2557,
   "states": {
     "deduplicated": 45,
     "exported": 9,
-    "reference_only": 2434
+    "reference_only": 2503
   },
-  "verified_link_aliases": 126
+  "verified_link_aliases": 1
 }

@@ -1,6 +1,6 @@
 # AgentOS 能力目标清单（CAPABILITY-OBJECTIVE）
 
-> 版本：AgentOS 1.9.2 · 注册表 1.4.0 · 能力总数 72
+> 版本：AgentOS 1.9.2 · 注册表 1.4.0 · 能力总数 75
 >
 > 本文件由 `policies/SKILL-REGISTRY.json` 生成（生成器：`bin/gen_capability_objective.py`），
 > 是**能力集合的机读基准**。`tests/verify_matrix_release.py` 会抽取本文件中每行开头的
@@ -72,6 +72,9 @@ vis-concept-illustration  D/visual · protocol · visual/visual-asset-production
 vis-dfm-illustration  D/visual · protocol · visual/visual-asset-production · DFM 配图、设计规范配图、注塑设计准则、工艺准则插图 · 6 项验收
 ui-slop-redesign  D/ui · protocol · unslop/unslop · unslop、去 AI 味界面、界面重设计、AI 感界面 · 2 项验收
 ui-product-catalog  D/ui · mapped · catalog/product-catalog-publishing · 产品目录、产品列表页、资料下载、datasheet下载 · 1 项验收
+ui-finesse-craft  D/ui · protocol · finesse-ui/finesse-ui · finesse-ui、finesse method、anti-cheap checklist · 1 项验收
+ui-finesse-terminology  D/ui · protocol · finesse-term/finesse-term · finesse-term、interaction terminology、H5 trap · 1 项验收
+ui-finesse-brief  D/requirements · protocol · finesse-brief/finesse-brief · finesse-brief、workbench spec、define before building · 1 项验收
 
 ## 域 E · mechanical
 
@@ -113,5 +116,5 @@ meta-weekly-learning  H/meta · mapped · weekly/weekly-governance-learning · �
 
 - candidate: 18 项
 - mapped: 30 项
-- protocol: 24 项
-- 合计: 72 项
+- protocol: 27 项
+- 合计: 75 项
