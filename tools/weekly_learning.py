@@ -795,6 +795,21 @@ def portable_agentos_profile(package, agentos, catalog):
     registry["agentos_version"] = (package / "governance/AgentOS/VERSION").read_text(encoding="utf-8-sig").strip()
     atomic(registry_path, registry)
 
+    # The objective manifest is the machine-checkable capability baseline and it is
+    # rendered from the registry. The registry above was just rewritten for this
+    # edition, so the manifest copied from the source tree now disagrees with it on
+    # every capability whose provider is not redistributed: the manifest would still
+    # publish those capabilities as deployed. Regenerate it from the shipped
+    # registry with the shipped generator, so the two files agree in this package.
+    # -B keeps the interpreter from writing bytecode into the payload.
+    generator = package / "governance/AgentOS/bin/gen_capability_objective.py"
+    if generator.is_file():
+        regenerated = subprocess.run([sys.executable, "-B", str(generator)],
+                                     capture_output=True, text=True, timeout=300)
+        if regenerated.returncode != 0:
+            raise Blocked("Portable capability objective regeneration failed: "
+                          + (regenerated.stderr or regenerated.stdout).strip())
+
     manifest = load(manifest_path)
     original_required = list(manifest["required_files"])
     present = [relative for relative in original_required

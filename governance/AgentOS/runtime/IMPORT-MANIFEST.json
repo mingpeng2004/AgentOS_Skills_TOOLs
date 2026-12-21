@@ -97,7 +97,7 @@
       "governance/AgentOS/skills/windows-crash-forensics/references/evidence-chain.md",
       "governance/AgentOS/skills/windows-crash-forensics/references/triage-playbook.md"
     ],
-    "source_manifest_sha256": "dd595707a0edc4e28615c2902fddbc2957e53ce2cb15d745cf39854b71192df1",
+    "source_manifest_sha256": "6e1c4aabc7cf854f0bd9fa177e04488a5f70a59d06c43ae15955edff8aa05309",
     "unavailable_capabilities": {
       "auditable-trip-handbook": [
         "plan-trip-handbook"
@@ -243,6 +243,12 @@
     "skills\\agentos-governed-integration\\references\\import-receipts-and-verification.md",
     "skills\\agentos-governed-integration\\references\\token-budget-workflow.md",
     "skills\\agentos-governed-integration\\references\\token-efficiency.md",
+    "skills\\product-engineering-team\\SKILL.md",
+    "skills\\product-engineering-team\\references\\roles\\ming-ee.md",
+    "skills\\product-engineering-team\\references\\roles\\ming-fw.md",
+    "skills\\product-engineering-team\\references\\roles\\ming-md.md",
+    "skills\\product-engineering-team\\references\\roles\\ming-pm.md",
+    "skills\\product-engineering-team\\references\\roles\\ming-sw.md",
     "skills\\production-skill-routing\\SKILL.md",
     "skills\\requirements-anchoring\\SKILL.md",
     "skills\\requirements-anchoring\\assets\\templates\\REQUIREMENTS.template.md",

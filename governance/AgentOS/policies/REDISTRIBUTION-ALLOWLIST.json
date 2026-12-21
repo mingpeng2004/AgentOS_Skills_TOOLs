@@ -52,6 +52,11 @@
       "path": "skills/product-catalog-publishing",
       "license": "MIT",
       "reason": "Owner-authored Skill; published in the governed corpus to back the product-catalog-publishing capability."
+    },
+    {
+      "path": "skills/product-engineering-team",
+      "license": "MIT",
+      "reason": "Owner-authored Skill published in the governed corpus; it ships as a registered bundled provider and backs the meta-role-dispatch capability (discipline role cards). Its candidate capabilities stay blocked and are not deployed by this Skill."
     }
   ],
   "excluded": [

@@ -22,12 +22,12 @@
       "sha256": "814185014c606d2d34c3f6db8a6ba9a5154b5d1f76c80c9607026a335fcb8d66"
     },
     "capability-assets.json": {
-      "bytes": 46408,
-      "sha256": "ed577e863fbb30f8661c7864f6f307e15a2bd518f7ff63d374bda380905bd728"
+      "bytes": 48025,
+      "sha256": "8f985e2f404121f139d26eb0bbce1a768a6d40ff2bba3e12809327ff26b04d9e"
     },
     "catalog.json": {
-      "bytes": 775573,
-      "sha256": "7c7edeb31a624bc68eeba34925d6100063bf067699209cda2e8e79c1600db041"
+      "bytes": 782854,
+      "sha256": "82aef522614f01c12c96593aaad29fc9ebf7826c7add1a80602393d9bb55b40d"
     },
     "config/policy.example.json": {
       "bytes": 361,
@@ -50,8 +50,8 @@
       "sha256": "e0313697ce5408061f310c6ebdd383c7290eb27e702acdb13b5a85b7c3cf335f"
     },
     "evidence/inventory.json": {
-      "bytes": 12828,
-      "sha256": "fd466e120c643ba992cf156ca1884845aaab8c12157c7a1bbe33c1e2e0859a09"
+      "bytes": 12829,
+      "sha256": "cdfeed41f6d5b7d6385789680e6ad9681d931fb77921d91961e2b5aba6476b7c"
     },
     "evidence/learning.json": {
       "bytes": 1756,
@@ -59,7 +59,7 @@
     },
     "evidence/validation.json": {
       "bytes": 2354,
-      "sha256": "f003b756cb422dd16670ca70beb66d7b1ca97539c855b49c4da0c44820fd7654"
+      "sha256": "56c9be7426a6f533d730f9a0c6df02c361b44e10f96f5a56e8eba68a9f43f1e4"
     },
     "governance/AgentOS/README.md": {
       "bytes": 8629,
@@ -218,16 +218,16 @@
       "sha256": "b0102d94be3064ae2cc0ef040cd855d15e9a1d14bce173f53c11355f3acfe341"
     },
     "governance/AgentOS/policies/REDISTRIBUTION-ALLOWLIST.json": {
-      "bytes": 3992,
-      "sha256": "2cd48f93a2a5cf63ec19844a79f741b3acc4d71e3eab7c2dbb4a81af7135d8ec"
+      "bytes": 4343,
+      "sha256": "78632fc624ebc07ada23edec78e44ccbd4a02e3c683e0a58988507143ec2316b"
     },
     "governance/AgentOS/policies/ROLE-ROUTING.json": {
       "bytes": 18677,
       "sha256": "9de36fb816883e91cb4f13e429fc0a88b7444f43049ac38a70a671c1ee0699b6"
     },
     "governance/AgentOS/policies/SKILL-REGISTRY.json": {
-      "bytes": 158522,
-      "sha256": "d68e7a6eb59c0902443eab6d95f12d3e3e5f1611e1d3ccc76deadceebe3f04dc"
+      "bytes": 162435,
+      "sha256": "d4b01d0f8cef29025bbbd755359b237b8cba78e3c0fce62a8a7b165619fe683e"
     },
     "governance/AgentOS/profiles/EMBEDDED.md": {
       "bytes": 2617,
@@ -254,8 +254,8 @@
       "sha256": "94173094cf19c3f71c26a70d5a92d044c9fca794975d345f999d663a01dce051"
     },
     "governance/AgentOS/protocols/CAPABILITY-OBJECTIVE.md": {
-      "bytes": 10743,
-      "sha256": "23ff97b348168e32402b6bea5a15f5ea430cf64e6d05e2dca7624cb1e67eec07"
+      "bytes": 10803,
+      "sha256": "b29c9c70575782f95f4cc8157f9b08d49047724509b5676be753ca6e5cb10899"
     },
     "governance/AgentOS/protocols/CLIENT-ADAPTER-CONTRACT.md": {
       "bytes": 3366,
@@ -398,8 +398,8 @@
       "sha256": "d054db5e2c800e271df74837d5da38616c7c58f61562bfc6bbf33a343fce7efa"
     },
     "governance/AgentOS/runtime/IMPORT-MANIFEST.json": {
-      "bytes": 15548,
-      "sha256": "5517f996d4f5c3f0bf7070f78524ce155e61a0ddac1a98e5b2aa0caf225f6aff"
+      "bytes": 15953,
+      "sha256": "f08007feb71eb8233a025e0a6a30855263f40db948430b9516519ad99dde6a32"
     },
     "governance/AgentOS/runtime/client-adapters.json": {
       "bytes": 39068,
@@ -620,6 +620,30 @@
     "governance/AgentOS/skills/product-catalog-publishing/references/link-verification-checklist.md": {
       "bytes": 2582,
       "sha256": "18ed810b75a89be3cd43266c3c244dc1927c97390b78d49bd9791d4f5f96bc0a"
+    },
+    "governance/AgentOS/skills/product-engineering-team/SKILL.md": {
+      "bytes": 3803,
+      "sha256": "233a3d1ff964b0fd0d78471dbf53adfe5e6f3b2c1c6ca05cfd6c63c0879782c8"
+    },
+    "governance/AgentOS/skills/product-engineering-team/references/roles/ming-ee.md": {
+      "bytes": 3746,
+      "sha256": "95401c2189883c4e8f38e2a769b40f48f23487949d1d278c98895a7c40d059e3"
+    },
+    "governance/AgentOS/skills/product-engineering-team/references/roles/ming-fw.md": {
+      "bytes": 3847,
+      "sha256": "af8482c4db5a24b102d645ebdabc966733cac16d0e1adbabae40d47a332a5679"
+    },
+    "governance/AgentOS/skills/product-engineering-team/references/roles/ming-md.md": {
+      "bytes": 3448,
+      "sha256": "e0de69ba670da2292fd9ee02a3044a144bd11bd4a75e6fae37c5b6463a207be6"
+    },
+    "governance/AgentOS/skills/product-engineering-team/references/roles/ming-pm.md": {
+      "bytes": 2946,
+      "sha256": "82772bd8df1683e6264cc42e4b99a76c08dc75f73bf228e2996a62cf9bf27ed7"
+    },
+    "governance/AgentOS/skills/product-engineering-team/references/roles/ming-sw.md": {
+      "bytes": 3357,
+      "sha256": "f83afcc2d2af4b4907caeed331cc96745309fb201b7b2a4af3d37cb5434f0cac"
     },
     "governance/AgentOS/skills/production-skill-routing/SKILL.md": {
       "bytes": 6202,
@@ -1082,8 +1106,8 @@
       "sha256": "7c95d465f6535ab85ad4719cf40c5d10cb15c9833072298ea090943b003b519e"
     },
     "tools/weekly_learning.py": {
-      "bytes": 78150,
-      "sha256": "372fb9896bd3b4e7e68478c2b017cde8066118a7d94ec830365e2c5cfaedf252"
+      "bytes": 79197,
+      "sha256": "0f8907ddce236911177797c18dae35ee414943b98e772e4fc8ec5e0ef9f23336"
     }
   },
   "schema": "agentos-portable-bundle-v1"

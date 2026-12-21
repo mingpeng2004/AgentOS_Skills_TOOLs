@@ -161,6 +161,36 @@
     {
       "canonical": true,
       "capabilities": [
+        "meta-role-dispatch"
+      ],
+      "dependencies": [],
+      "entry": "governance/AgentOS/skills/product-engineering-team/SKILL.md",
+      "hashes": {
+        "governance/AgentOS/skills/product-engineering-team/SKILL.md": "233a3d1ff964b0fd0d78471dbf53adfe5e6f3b2c1c6ca05cfd6c63c0879782c8",
+        "governance/AgentOS/skills/product-engineering-team/references/roles/ming-ee.md": "95401c2189883c4e8f38e2a769b40f48f23487949d1d278c98895a7c40d059e3",
+        "governance/AgentOS/skills/product-engineering-team/references/roles/ming-fw.md": "af8482c4db5a24b102d645ebdabc966733cac16d0e1adbabae40d47a332a5679",
+        "governance/AgentOS/skills/product-engineering-team/references/roles/ming-md.md": "e0de69ba670da2292fd9ee02a3044a144bd11bd4a75e6fae37c5b6463a207be6",
+        "governance/AgentOS/skills/product-engineering-team/references/roles/ming-pm.md": "82772bd8df1683e6264cc42e4b99a76c08dc75f73bf228e2996a62cf9bf27ed7",
+        "governance/AgentOS/skills/product-engineering-team/references/roles/ming-sw.md": "f83afcc2d2af4b4907caeed331cc96745309fb201b7b2a4af3d37cb5434f0cac"
+      },
+      "id": "skill.product-engineering-team",
+      "kind": "skill",
+      "license": "MIT",
+      "name": "product-engineering-team",
+      "platforms": [
+        "*"
+      ],
+      "provenance": "Owner-authored source; explicit public MIT authorization 2026-10-25; exported-content hashes.",
+      "side_effects": [
+        "Read method files only; no permission implied"
+      ],
+      "status": "active",
+      "supersedes": [],
+      "version": "1.0.0"
+    },
+    {
+      "canonical": true,
+      "capabilities": [
         "plan-wbs",
         "plan-gate",
         "plan-rolling",
@@ -553,7 +583,7 @@
       ],
       "entry": "tools/weekly_learning.py",
       "hashes": {
-        "tools/weekly_learning.py": "372fb9896bd3b4e7e68478c2b017cde8066118a7d94ec830365e2c5cfaedf252"
+        "tools/weekly_learning.py": "0f8907ddce236911177797c18dae35ee414943b98e772e4fc8ec5e0ef9f23336"
       },
       "id": "tool.distribution.weekly-learning",
       "kind": "tool",

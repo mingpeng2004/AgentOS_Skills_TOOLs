@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:10:27.150066+00:00",
+  "generated_at": "2026-12-21T03:23:18.816555+00:00",
   "published_files_sha256": {
     "governance/AgentOS/installer/AgentOS.Setup.cs": "bbda8bdbfdcb6e5a25563b151e63ca7711f8c5e4b80ef0bdcea102ccc5f7e9a2",
     "governance/AgentOS/installer/build-installer.ps1": "f69f6c1fff57b1561046f7c75b5efc14191fe679783a07d332d5ddb7fc9483f9",
@@ -18,7 +18,7 @@
     "tools/security_check.ps1": "5affbcddee086e5e5948cb553211e0fd9bec8c33c3ce38988a43d6a3509886cf",
     "tools/templates/portable_agentos_matrix_test.py": "c99c66ce2a548537964306668e0f89f4973d56830f5347db36faa0114552f5be",
     "tools/verify_release.py": "7c95d465f6535ab85ad4719cf40c5d10cb15c9833072298ea090943b003b519e",
-    "tools/weekly_learning.py": "372fb9896bd3b4e7e68478c2b017cde8066118a7d94ec830365e2c5cfaedf252"
+    "tools/weekly_learning.py": "0f8907ddce236911177797c18dae35ee414943b98e772e4fc8ec5e0ef9f23336"
   },
   "schema": "agentos-published-verification-v1",
   "scope": "Digests of the tools/ and tests/ files as they ship in this package, including the security scanner. It is not a staged-package, installer, security, independent-review, client-activation or remote-publication receipt; those are separate artifacts with separate scopes.",

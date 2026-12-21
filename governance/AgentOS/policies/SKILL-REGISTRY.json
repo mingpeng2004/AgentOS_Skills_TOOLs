@@ -4321,6 +4321,76 @@
         "Apply ui-finesse-brief within the current confirmed scope; label missing facts.",
         "Produce the declared result, verify it, and link current claims before handoff."
       ]
+    },
+    {
+      "acceptance": [
+        "The selected role card exists, is named by role_id, and its deliverables and self-check items are stated.",
+        "Process roles and discipline roles are not conflated; A4 verification, A5 audit and A10 integration duties are preserved.",
+        "Candidate capabilities named by the role card are reported as blocked gaps, never as delivered capability.",
+        "The routing result is labelled advice, and the role claims neither execution authorization nor an evidence level."
+      ],
+      "availability": "protocol",
+      "domain": "H",
+      "downstream": [],
+      "failure_modes": [
+        {
+          "failure": "Role chosen by file name or habit instead of role_id routing",
+          "response": "Re-route through policies/ROLE-ROUTING.json and record the corrected role_id."
+        },
+        {
+          "failure": "A discipline role signs for another discipline's technical conclusion",
+          "response": "Return the conclusion to the owning role and escalate the interface conflict to the coordinator."
+        },
+        {
+          "failure": "A candidate capability is treated as available because several roles agree",
+          "response": "Keep it blocked, report the gap and require the missing tool or external verification."
+        },
+        {
+          "failure": "Routing is read as execution permission",
+          "response": "Stop before the action and obtain the user's confirmation for hardware, credential, deletion or external-dependency work."
+        }
+      ],
+      "group": "meta",
+      "id": "meta-role-dispatch",
+      "inputs": [
+        "task",
+        "goals",
+        "constraints"
+      ],
+      "limits": "角色卡是行为契约与分派建议，不携带产品数据、凭据或机器配置；它不构成执行授权，也不证明任何 candidate 能力已部署。技术结论的证据等级由 protocols/TRUTH-AND-EVIDENCE.md 判定，不由角色自称。",
+      "outputs": [
+        {
+          "format": "project-owned role assignment and interface note",
+          "id": "result",
+          "purpose": "Selected discipline role card, its deliverable contract, adjacent-role interfaces and explicitly blocked candidate capabilities."
+        }
+      ],
+      "provider": "product-engineering",
+      "resources": [
+        "references/roles/ming-pm.md",
+        "references/roles/ming-md.md",
+        "references/roles/ming-ee.md",
+        "references/roles/ming-fw.md",
+        "references/roles/ming-sw.md"
+      ],
+      "scenarios": [
+        "Assign the PM/MD/EE/FW/SW discipline role card for a mechatronic product unit and state its deliverables, adjacent-role interfaces and blocked candidate capabilities."
+      ],
+      "triggers": [
+        "学科角色",
+        "角色卡",
+        "机电角色分派",
+        "discipline role",
+        "role card"
+      ],
+      "upstream": [],
+      "workflow": [
+        "Read the task, the declared authoritative inputs and policies/ROLE-ROUTING.json before naming any role.",
+        "Select the discipline role by role_id (PM/MD/EE/FW/SW), not by file name, and keep it orthogonal to the coordinator and A1-A10 process roles.",
+        "State the role's deliverables, self-check items and adjacent-role interfaces; hand a technical conclusion to the owning discipline role instead of signing for it.",
+        "Keep every candidate capability blocked and report the gap explicitly; several roles agreeing is not verification.",
+        "Record the routing as advice: a disagreement is resolved by the coordinator, and hardware, credential, deletion and external-dependency actions still require user confirmation."
+      ]
     }
   ],
   "providers": [
@@ -4398,6 +4468,11 @@
       "bundled": "",
       "id": "finesse-brief",
       "skill": "finesse-brief"
+    },
+    {
+      "bundled": "skills/product-engineering-team",
+      "id": "product-engineering",
+      "skill": "product-engineering-team"
     }
   ],
   "schema": "agentos-skill-registry-v1",
